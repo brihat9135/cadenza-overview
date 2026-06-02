@@ -1,6 +1,6 @@
 # Cadenza
 
-[cadenza.cafe](https://cadenza.cafe) — interactive music theory and improvisation platform.
+[cadenza.cafe](https://cadenza.cafe) - interactive music theory and improvisation platform.
 
 Solo-built. The code is private; this repo is an overview of the technical work.
 
